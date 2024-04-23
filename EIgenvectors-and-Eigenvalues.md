@@ -3,9 +3,9 @@
 An eigenvector and eigenvalue are concepts in linear algebra that are associated with square matrices. Let's break down each term:
 
 Eigenvalue:
-An eigenvalue λ of a square matrix A is a scalar (a single number) that represents a factor by which an eigenvector is scaled when the matrix AA operates on it. Specifically, if A is an n×n matrix and v is a non-zero vector in Rn (or Cn), then vv is an eigenvector of A corresponding to the eigenvalue λλ if Av=λvAv=λv. This can also be written as (A−λI)v=0, where II is the identity matrix of the same size as A.
+An eigenvalue λ of a square matrix A is a scalar (a single number) that represents a factor by which an eigenvector is scaled when the matrix AA operates on it. Specifically, if A is an n×n matrix and v is a non-zero vector in Rn (or Cn), then v is an eigenvector of A corresponding to the eigenvalue λ if Av=λv. This can also be written as (A−λI)v=0, where II is the identity matrix of the same size as A.
 
-The eigenvalues of a matrix A are often crucial in understanding the behavior of linear transformations represented by AA. They provide information about how these transformations stretch or compress vectors in specific directions.
+The eigenvalues of a matrix A are often crucial in understanding the behavior of linear transformations represented by A. They provide information about how these transformations stretch or compress vectors in specific directions.
 
 Eigenvector:
 An eigenvector v of a square matrix A corresponding to an eigenvalue λ is a non-zero vector that, when multiplied by A, results in a new vector that is parallel to v, scaled by λ. In other words, Av=λv.
